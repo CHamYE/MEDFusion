@@ -66,5 +66,25 @@
     }
   },
   "zero_post_cutoff_verified": true,
+  "full_text_screening": {
+    "workbook_entries": 236,
+    "internal_duplicates_removed": 8,
+    "unique_workbook_studies": 228,
+    "subsequent_additions": 10,
+    "total_full_text_assessed": 238,
+    "included_primary_catalog": 192,
+    "excluded_from_primary_catalog": 46,
+    "retained_contextual_citations": 19,
+    "excluded_completely": 27,
+    "excluded_completely_breakdown": {
+      "retracted": 1,
+      "inaccessible_full_text": 1,
+      "review_non_primary": 1,
+      "out_of_scope_domain_or_reconstruction": 2,
+      "incomplete_or_unretained_legacy": 22
+    },
+    "cross_author_overlaps_reconciled": 5,
+    "fusion_level_disagreements_resolved": 1
+  },
   "note": "Two-database audit (PubMed PDAT & EDAT <= 2026/03/17; OpenAlex title_and_abstract phrase search <= 2026-03-17); deduplicated by normalized DOI and compact title."
 }
