@@ -2,15 +2,16 @@
 
 ## 📌 Overview
 
-This folder mirrors Section 6 of the survey. It separates four kinds of resource that are often conflated: public datasets, preprocessing tools, training frameworks, evaluation and visualization utilities, and deployment tools.
+This folder mirrors Section 6 of the survey. It separates five kinds of resource that are often conflated: public datasets, preprocessing tools, training frameworks, evaluation and visualization utilities, and deployment tools, alongside the logged retrieval audit in [`search_audit/`](../search_audit/README.md).
 
 | Folder | Content | Manuscript |
 |---|---|---|
-| [`Datasets/`](Datasets/dataset_list.md) | Ten public datasets used in MMIF studies | Section 6.2, Table 9 |
+| [`Datasets/`](Datasets/dataset_list.md) | Ten public datasets used in MMIF studies | Section 6.2, Table 10 |
 | [`Data_Preprocessing/`](Data_Preprocessing/tool_list.md) | Registration, resampling, normalization, ROI handling | Section 6.1 |
 | [`Model_design_and_training_frameworks/`](Model_design_and_training_frameworks/mdtf_list.md) | Frameworks for building and training fusion models | Section 6.3 |
 | [`Evaluation_and_visualization/`](Evaluation_and_visualization/evalvisual_list.md) | Metrics, statistical testing, figures | Section 6.4 |
-| [`Deployment_and_inference/`](Deployment_and_inference/DeployInfer_list.md) | Export, optimization, packaging | Section 6.5 |
+| [`Deployment_and_inference/`](Deployment_and_inference/DeployInfer_list.md) | Export, optimization, packaging | Section 6.1 & Table 9 |
+| [`../search_audit/`](../search_audit/README.md) | Logged PubMed & OpenAlex query records and 192-study reconciliation | Section 1.3, Fig. 1 |
 
 ![Evaluation metric frequency](../assets/fig9.png)
 
@@ -18,13 +19,14 @@ This folder mirrors Section 6 of the survey. It separates four kinds of resource
 
 ## 📋 Tables
 
-- [Table 8 — software components](../tables/table8_tools.md)
-- [Table 9 — public datasets](../tables/table9_datasets.md)
-- [Table 10 — evaluation system](../tables/table10_evaluation.md)
+- [Table 8 — selection guidance matrix](../tables/table8_selection_matrix.md)
+- [Table 9 — software components](../tables/table9_tools.md)
+- [Table 10 — public datasets](../tables/table10_datasets.md)
+- [Table 11 — evaluation system](../tables/table11_evaluation.md)
 
 ## 🔁 Reproducibility protocol
 
-Section 6.6 of the manuscript specifies a paired-image protocol: fixed registration and resampling, stated intensity normalization, one metric implementation with parameters, and a reported split. The repository records the same fields so that a reported score can be traced to a configuration.
+Section 6.1 and Table 9 specify the reproducibility records required across a paired-image pipeline: fixed registration and resampling, stated intensity normalization, explicit metric implementation and parameters, and a patient-level split. The repository records the same fields so that a reported score can be traced to a configuration.
 
 A tool is listed because it performs a defined step, not because it has been used in a reproduced pipeline. The survey therefore separates availability from evidence: a link to code is not a reproduction, and a reported metric is not an external validation.
 

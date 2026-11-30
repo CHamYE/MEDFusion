@@ -1,4 +1,4 @@
-# Table 10 — Evaluation System for MMIF
+# Table 11 — Evaluation System for MMIF
 
 The manuscript organises evaluation into four dimensions and their measures. The full descriptions and metric formulas are in the manuscript table and in Section 6.4; this page records the structure so that the repository and the paper use the same vocabulary.
 
@@ -14,4 +14,4 @@ The manuscript organises evaluation into four dimensions and their measures. The
 
 ## Reading note
 
-Source-referenced measures compare the fused image with the specified source images; they do not measure fidelity to a ground-truth fused target, because MMIF has none. Output statistics can be inflated by noise, which is why they are reported alongside task-level or reader evidence rather than alone.
+Source-referenced measures compare the fused image with the specified source images; they do not measure fidelity to a ground-truth fused target, because MMIF has none. No-reference output statistics are susceptible to score inflation from noise or artifacts without establishing useful information transfer, which is why they must be reported alongside task-level or reader evidence under fixed preprocessing and normalization protocols rather than alone.

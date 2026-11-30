@@ -27,4 +27,8 @@ This folder mirrors Section 5 of the survey. Fusion is rarely the endpoint: it s
 
 ## 🧮 Relation to the evaluation framework
 
-The metric families used in these folders follow Table 10 of the manuscript: source-referenced measures, output statistics, task performance, efficiency, and robustness. The metric-frequency analysis in Fig. 9 shows that task-level measures remain uncommon, which is the gap these folders are intended to make visible.
+The metric families used in these folders follow [Table 11](../tables/table11_evaluation.md) of the manuscript: source-referenced measures, output statistics, task performance, efficiency, and robustness. The metric-frequency analysis in Fig. 9 shows that task-level measures remain uncommon, which is the gap these folders are intended to make visible.
+
+## 🎯 Condition-to-configuration selection
+
+[Table 8](../tables/table8_selection_matrix.md) synthesizes study conditions, recommended configurations, prerequisites and risks, and pointers to the corresponding discussion sections.

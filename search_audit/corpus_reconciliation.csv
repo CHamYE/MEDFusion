@@ -1,0 +1,193 @@
+study_id,citation_key,year,title,doi,in_pubmed_logged,in_openalex_logged,direct_match,reconciliation_category
+1,mikolajczyk1993test,1993,A Test-Bed for Computer-Assisted Fusion of Multi-Modality Medical Images,,0,1,1,direct_logged_match
+2,bloch1996some,1996,Some Aspects of Dempster-Shafer Evidence Theory for Classification of Multi-Modality Medical Images Taking Partial Volume Effect into Account,10.1016/0167-8655(96)00039-6,0,0,0,topical_and_citation_chasing_omits_fusion
+3,aguilar2001neurophysiologically,2001,Neurophysiologically-Motivated Sensor Fusion for Visualization and Characterization of Medical Imagery,,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+4,lifeng2001multi,2001,Multi-Modality Medical Image Fusion Based on Wavelet Analysis and Quality Evaluation,,0,1,1,direct_logged_match
+5,aguilar2002fusion,2002,Fusion of Multi-Modality Volumetric Medical Imagery,10.1109/icif.2002.1020950,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+6,chen2004three,2004,Three-Dimensional Reconstruction and Fusion for Multi-Modality Spinal Images,10.1016/j.compmedimag.2003.08.001,1,0,1,direct_logged_match
+7,pietrzyk2004investigation,2004,Investigation of Fusion Strategies of Multi-Modality Images,10.1109/nssmic.2004.1462740,0,0,0,topical_and_citation_chasing_omits_medical
+8,xie20043d,2004,3D Voxel Fusion of Multi-Modality Medical Images in a Clinical Treatment Planning System,,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+9,li2005new,2005,A New Algorithm of Multi-Modality Medical Image Fusion Based on Pulse-Coupled Neural Networks,10.1007/11539087_131,0,1,1,direct_logged_match
+10,wang2006application,2006,The Application of Wavelet Transform to Multi-Modality Medical Image Fusion,10.1109/icnsc.2006.1673156,0,1,1,direct_logged_match
+11,10.1117/12.710323,2007,MRI evaluation of RF ablation scarring for atrial fibrillation treatment,10.1117/12.710323,0,0,0,topical_and_citation_chasing_omits_fusion
+12,10.1117/12.710344,2007,Fusion of real-time transrectal ultrasound with pre-acquired MRI for multi-modality prostate imaging,,0,0,0,topical_and_citation_chasing_omits_medical
+13,Ali20022010,2010,A Curvelet Transform Approach for the Fusion of MR and CT Images,10.1080/09500340903541056,0,0,0,topical_and_citation_chasing_omits_medical
+14,teng2010multimodality,2010,A Multimodality Medical Image Fusion Algorithm Based on Wavelet Transform,10.1007/978-3-642-13498-2_82,0,1,1,direct_logged_match
+15,parmar2012comparative,2012,A Comparative Analysis of Multimodality Medical Image Fusion Methods,10.1109/ams.2012.46,0,1,1,direct_logged_match
+16,CuiyinLIU2013,2013,Multi-Modality Image Fusion using the Nonsubsampled Contourlet Transform,10.1587/transinf.e96.d.2215,0,1,1,direct_logged_match
+17,bhatnagar2013human,2013,Human Visual System Inspired Multi-Modal Medical Image Fusion Framework,10.1016/j.eswa.2012.09.011,0,1,1,direct_logged_match
+18,guruprasad2013medical,2013,"A Medical Multi-Modality Image Fusion of CT/PET with PCA, DWT Methods.",10.21917/ijivp.2013.0098,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+19,SINGH201449,2014,Fusion of Multimodal Medical Images using Daubechies Complex Wavelet Transform – a Multiresolution Approach,10.1016/j.inffus.2012.09.005,0,1,1,direct_logged_match
+20,mei2014Re,2014,Registration of the Cone Beam CT and Blue-Ray Scanned Dental Model Based on the Improved ICP Algorithm,10.1155/2014/348740,1,0,1,direct_logged_match
+21,10.1117/12.2082160,2015,Surface-based registration of liver in ultrasound and CT,10.1117/12.2082160,0,0,0,topical_and_citation_chasing_omits_fusion
+22,7339067,2015,Block Medical Image Fusion Based on Adaptive Pcnn,10.1109/icsess.2015.7339067,0,1,1,direct_logged_match
+23,bhavana2015multi,2015,Multi-Modality Medical Image Fusion using Discrete Wavelet Transform,10.1016/j.procs.2015.10.057,0,1,1,direct_logged_match
+24,lam2015quasi,2015,Quasi-Conformal Hybrid Multi-Modality Image Registration and Its Application to Medical Image Fusion,10.1007/978-3-319-27857-5_72,0,1,1,direct_logged_match
+25,liu2015general,2015,A General Framework for Image Fusion Based on Multi-Scale Transform and Sparse Representation,10.1016/j.inffus.2014.09.004,0,1,1,direct_logged_match
+26,7493345,2016,CT and MRI Fusion for Postimplant Prostate Brachytherapy Evaluation,,0,0,0,topical_and_citation_chasing_omits_medical
+27,DU2016326,2016,Union Laplacian Pyramid with Multiple Features for Medical Image Fusion,,0,1,1,direct_logged_match
+28,XU2016588,2016,Multimodal Medical Image Fusion using PCNN Optimized by the QPSO Algorithm,10.1016/j.asoc.2016.03.028,0,1,1,direct_logged_match
+29,zhu2016novel,2016,A Novel Dictionary Learning Approach for Multi-Modality Medical Image Fusion,10.1016/j.neucom.2016.06.036,0,1,1,direct_logged_match
+30,NANDISH2017329,2017,Multiresolution Image Registration for Multimodal Brain Images and Fusion for Better Neurosurgical Planning,10.1016/j.bj.2017.09.002,1,0,1,direct_logged_match
+31,dai2017application,2017,The Application of Multi-Modality Medical Image Fusion Based Method to Cerebral Infarction,10.1186/s13640-017-0204-3,0,1,1,direct_logged_match
+32,liu2017medical,2017,A Medical Image Fusion Method Based on Convolutional Neural Networks,10.23919/icif.2017.8009769,0,1,1,direct_logged_match
+33,rajalingam2017multimodality,2017,Multimodality Medical Image Fusion Based on Hybrid Fusion Techniques,,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+34,song2017a,2017,A Novel Fusion Framework Based on Adaptive PCNN in NSCT Domain for Whole-Body PET and CT Images,10.1155/2017/8407019,0,0,0,topical_and_citation_chasing_omits_medical
+35,JIN2018379,2018,Multimodal Sensor Medical Image Fusion Based on Nonsubsampled Shearlet Transform and S-PCNNs in HSV Space,10.1016/j.sigpro.2018.08.002,0,1,1,direct_logged_match
+36,Ramlal2018,2018,Multimodal Medical Image Fusion using Non-Subsampled Shearlet Transform and Pulse Coupled Neural Network Incorporated with Morphological Gradient,10.1007/s11760-018-1303-z,0,1,1,direct_logged_match
+37,SHAHDOOSTI20189,2018,Multimodal Image Fusion using Sparse Representation Classification in Tetrolet Domain,10.1016/j.dsp.2018.04.002,0,1,1,direct_logged_match
+38,Shahdoosti2018,2018,MRI and PET Image Fusion using Structure Tensor and Dual Ripplet-II Transform,,0,1,1,direct_logged_match
+39,chao2018multi,2018,Multi-Modality Image Fusion Based on Enhanced Fuzzy Radial Basis Function Neural Networks,10.1016/j.ejmp.2018.03.008,1,1,1,direct_logged_match
+40,guo2018com,2018,Combining Multi-Modality Data for Searching Biomarkers in Schizophrenia,10.1371/journal.pone.0191202,0,0,0,topical_and_citation_chasing_omits_fusion
+41,guo2018medical,2018,Medical Image Segmentation Based on Multi-Modal Convolutional Neural Network: Study on Image Fusion Schemes,10.1109/isbi.2018.8363717,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+42,kaur2018fusion,2018,Fusion of Multi-Modality Medical Images: A Fuzzy Approach,10.1109/cccs.2018.8586829,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+43,li2018joint,2018,"Joint Medical Image Fusion, Denoising and Enhancement via Discriminative Low-Rank Sparse Dictionaries Learning",10.1016/j.patcog.2018.02.005,0,1,1,direct_logged_match
+44,liu2018multi,2018,Multi-Modality Medical Image Fusion Based on Image Decomposition Framework and Nonsubsampled Shearlet Transform,10.1016/j.bspc.2017.10.001,0,1,1,direct_logged_match
+45,nair2018multi,2018,"Multi-Sensor, Multi-Modal Medical Image Fusion for Color Images: A Multi-Resolution Approach",10.1109/icoac44903.2018.8939112,0,1,1,direct_logged_match
+46,rajalingam2018combining,2018,Combining Multi-Modality Medical Image Fusion Based on Hybrid Intelligence for Disease Identification,,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+47,zhu2018novel,2018,A Novel Multi-Modality Image Fusion Method Based on Image Decomposition and Sparse Representation,10.1016/j.ins.2017.09.010,0,0,0,topical_and_citation_chasing_omits_medical
+48,10.1117/12.2512775,2019,Scale ratio ICP for 3D registration of coronary venous anatomy with left ventricular epicardial surface to guide CRT lead placement,10.1117/12.2512775,0,0,0,topical_and_citation_chasing_omits_fusion
+49,8599078,2019,Deep Learning-Based Image Segmentation on Multimodal Medical Imaging,,1,0,1,direct_logged_match
+50,8627371,2019,Medical Image Fusion via Convolutional Sparsity Based Morphological Component Analysis,10.1109/lsp.2019.2895749,0,1,1,direct_logged_match
+51,8788600,2019,Multimodal Medical Image Fusion using Hybrid Layer Decomposition with CNN-Based Feature Mapping and Structural Clustering,10.1109/tim.2019.2933341,0,1,1,direct_logged_match
+52,PRAKASH2019995,2019,Multiscale Fusion of Multimodal Medical Images using Lifting Scheme Based Biorthogonal Wavelet Transform,10.1016/j.ijleo.2018.12.028,0,1,1,direct_logged_match
+53,Ramlal2019,2019,Brain CT and MRI Medical Image Fusion using Convolutional Neural Networks and a Dual-Channel Spiking Cortical Model,10.1007/s11517-018-1935-8,1,1,1,direct_logged_match
+54,Zhao_2019,2019,Tumor Co-Segmentation in PET/CT using Multi-Modality Fully Convolutional Neural Network,10.1088/1361-6560/aaf44b,0,0,0,topical_and_citation_chasing_omits_fusion
+55,diwakar2019multi,2019,Multi-Modality Medical Image Fusion using Fuzzy Local Information C-Means Clustering in SWT Domain,10.1007/978-981-15-4451-4_44,0,1,1,direct_logged_match
+56,dolz2019,2019,IVD-Net: Intervertebral Disc Localization and Segmentation in MRI with a Multi-modal UNet,10.1007/978-3-030-13736-6_11,0,0,0,topical_and_citation_chasing_omits_fusion
+57,el2019optimal,2019,An Optimal Wavelet-Based Multi-Modality Medical Image Fusion Approach Based on Modified Central Force Optimization and Histogram Matching,10.1007/s11042-019-7552-1,0,1,1,direct_logged_match
+58,lahoud2019zero,2019,Zero-Learning Fast Medical Image Fusion,10.23919/fusion43075.2019.9011178,0,1,1,direct_logged_match
+59,zhu2019phase,2019,A Phase Congruency and Local Laplacian Energy Based Multi-Modality Medical Image Fusion Method in NSCT Domain,,0,1,1,direct_logged_match
+60,9005243,2020,Laplacian Redecomposition for Multimodal Medical Image Fusion,10.1109/tim.2020.2975405,0,1,1,direct_logged_match
+61,CHEN202027,2020,Mmfnet: A Multi-Modality MRI Fusion Network for Segmentation of Nasopharyngeal Carcinoma,10.1016/j.neucom.2020.02.002,0,0,0,topical_and_citation_chasing_omits_medical
+62,DING202019,2020,A Multi-Path Adaptive Fusion Network for Multimodal Brain Tumor Segmentation,10.1016/j.neucom.2020.06.078,0,0,0,topical_and_citation_chasing_omits_medical
+63,ZHANG202099,2020,IFCNN: A General Image Fusion Framework Based on Convolutional Neural Network,10.1016/j.inffus.2019.07.011,0,0,0,topical_and_citation_chasing_omits_medical
+64,algarni2020automated,2020,Automated Medical Diagnosis System Based on Multi-Modality Image Fusion and Deep Learning,10.1007/s11277-019-06899-6,0,1,1,direct_logged_match
+65,fang2020esenmble,2020,Ensemble of Deep Convolutional Neural Networks Based Multi-Modality Images for Alzheimer's Disease Diagnosis,10.1049/iet-ipr.2019.0617,0,0,0,topical_and_citation_chasing_omits_fusion
+66,hu2020multi,2020,Multi-Modality Medical Image Fusion Based on Separable Dictionary Learning and Gabor Filtering,10.1016/j.image.2019.115758,0,1,1,direct_logged_match
+67,huang2020mgmdcgan,2020,MGMDcGAN: Medical Image Fusion using Multi-Generator Multi-Discriminator Conditional Generative Adversarial Network,10.1109/access.2020.2982016,0,1,1,direct_logged_match
+68,lv2019multi,2020,Multi-Level Multi-Modality Fusion Radiomics: Application to PET and CT Imaging for Prognostication of Head and Neck Cancer,10.1109/jbhi.2019.2956354,0,0,0,topical_and_citation_chasing_omits_medical
+69,ma2020ddcgan,2020,DDcGAN: A Dual-Discriminator Conditional Generative Adversarial Network for Multi-Resolution Image Fusion,10.1109/tip.2020.2977573,1,0,1,direct_logged_match
+70,maqsood2020multi,2020,Multi-Modal Medical Image Fusion Based on Two-Scale Image Decomposition and Sparse Representation,10.1016/j.bspc.2019.101810,0,1,1,direct_logged_match
+71,parvathy2020multi,2020,Multi-Modality Medical Image Fusion using Hybridization of Binary Crow Search Optimization,10.1007/s10729-019-09492-2,1,1,1,direct_logged_match
+72,peng2020multi,2020,Multi-Modality Information Fusion for Radiomics-Based Neural Architecture Search,10.1007/978-3-030-59728-3_74,0,0,0,topical_and_citation_chasing_omits_medical
+73,ullah2020multi,2020,Multi-Modality Medical Images Fusion Based on Local-Features Fuzzy Sets and Novel Sum-Modified-Laplacian in Non-Subsampled Shearlet Transform Domain,10.1016/j.bspc.2019.101724,0,1,1,direct_logged_match
+74,wang2020multi,2020,Multi-Modality Medical Image Fusion using Convolutional Neural Network and Contrast Pyramid,10.3390/s20082169,1,1,1,direct_logged_match
+75,zhang2019multi,2020,Multi-Modality Image Fusion in Adaptive-Parameters SPCNN Based on Inherent Characteristics of Image,10.1109/jsen.2019.2948783,0,0,0,topical_and_citation_chasing_omits_medical
+76,zhang2020rethinking,2020,Rethinking the Image Fusion: A Fast Unified Image Fusion Network Based on Proportional Maintenance of Gradient and Intensity,10.1609/aaai.v34i07.6975,0,1,1,direct_logged_match
+77,9521163,2021,Bidirectional Mapping Generative Adversarial Networks for Brain MR to PET Synthesis,10.1109/tmi.2021.3107013,0,0,0,topical_and_citation_chasing_omits_fusion
+78,9829686,2021,Multimodal Image Fusion Employing Discrete Cosine Transform,10.1109/wiecon-ece54711.2021.9829686,0,0,0,topical_and_citation_chasing_omits_medical
+79,F2021,2021,Deep Learning Supported Disease Detection with Multi-Modality Image Fusion,10.3233/XST-210851,1,0,1,direct_logged_match
+80,Hemanth2021,2021,Image Fusion Practice to Improve the Ischemic-Stroke-Lesion Detection for Efficient Clinical Decision Making,10.1007/s12065-020-00551-0,0,0,0,topical_and_citation_chasing_omits_medical
+81,JOSE2021102480,2021,An Image Quality Enhancement Scheme Employing Adolescent Identity Search Algorithm in the NSST Domain for Multimodal Medical Image Fusion,10.1016/j.bspc.2021.102480,0,1,1,direct_logged_match
+82,WANG2021114574,2021,Medical Image Fusion Based on Convolutional Neural Networks and Non-Subsampled Contourlet Transform,10.1016/j.eswa.2021.114574,0,1,1,direct_logged_match
+83,babak2021multi,2021,Multi-Modal Neuroimaging Feature Fusion via 3D Convolutional Neural Network Architecture for Schizophrenia Diagnosis,10.3233/ida-205113,0,0,0,topical_and_citation_chasing_omits_medical
+84,dinh2021combining,2021,Combining Gabor Energy with Equilibrium Optimizer Algorithm for Multi-Modality Medical Image Fusion,10.1016/j.bspc.2021.102696,0,1,1,direct_logged_match
+85,diwakar2021multi,2021,Multi-Modal Medical Image Fusion Framework using Co-Occurrence Filter and Local Extrema in NSST Domain,10.1016/j.bspc.2021.102788,0,1,1,direct_logged_match
+86,fu2021multiscale,2021,A Multiscale Residual Pyramid Attention Network for Medical Image Fusion,10.1016/j.bspc.2021.102488,0,1,1,direct_logged_match
+87,fu2021ppt,2021,PPT Fusion: Pyramid Patch Transformerfor a Case Study in Image Fusion,,0,0,0,topical_and_citation_chasing_omits_medical
+88,kaur2021multi,2021,Multi-Modality Medical Image Fusion using Cross-Bilateral Filter and Neuro-Fuzzy Approach,10.4103/jmp.jmp_14_21,1,1,1,direct_logged_match
+89,li2021novel,2021,A Novel Fusion Method Based on Dynamic Threshold Neural P Systems and Nonsubsampled Contourlet Transform for Multi-Modality Medical Images,10.1016/j.sigpro.2020.107793,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+90,liu2020bilevel,2021,A Bilevel Integrated Model with Data-Driven Layer Ensemble for Multi-Modality Image Fusion,10.1109/tip.2020.3043125,0,0,0,topical_and_citation_chasing_omits_medical
+91,liu2021searching,2021,Searching a Hierarchically Aggregated Fusion Architecture for Fast Multi-Modality Image Fusion,10.1145/3474085.3475299,0,0,0,topical_and_citation_chasing_omits_medical
+92,nie2020multi,2021,Multi-Source Information Exchange Encoding with PCNN for Medical Image Fusion,10.1109/tcsvt.2020.2998696,0,1,1,direct_logged_match
+93,tang2021green,2021,Green Fluorescent Protein and Phase Contrast Image Fusion via Detail Preserving Cross Network,10.1109/tci.2021.3083965,0,0,0,topical_and_citation_chasing_omits_medical
+94,xu2021emfusion,2021,EMFusion: An Unsupervised Enhanced Medical Image Fusion Network,10.1016/j.inffus.2021.06.001,0,1,1,direct_logged_match
+95,zhang2021sdnet,2021,SDNet: A Versatile Squeeze-and-Decomposition Network for Real-Time Image Fusion,10.1007/s11263-021-01501-8,0,0,0,topical_and_citation_chasing_omits_medical
+96,zhao2021medical,2021,Medical Image Fusion Method Based on Dense Block and Deep Convolutional Generative Adversarial Network,10.1007/s00521-020-05421-5,0,1,1,direct_logged_match
+97,9669065,2022,Breast Tumor Classification Based on MRI-US Images by Disentangling Modality Features,10.1109/jbhi.2022.3140236,0,0,0,topical_and_citation_chasing_omits_fusion
+98,Abdelfatih2022,2022,An Adaptive Image Fusion Algorithm in the NSST Based on CDF 9/7 for Neurodegenerative Diseases,10.18280/ts.390432,0,1,1,direct_logged_match
+99,Li2022,2022,TAUNet: A Triple-Attention-Based Multi-Modality MRI Fusion U-Net for Cardiac Pathology Segmentation,,0,0,0,topical_and_citation_chasing_omits_medical
+100,PALANISAMI2022103762,2022,A New Approach of Multi-Modal Medical Image Fusion using Intuitionistic Fuzzy Set,10.1016/j.bspc.2022.103762,0,1,1,direct_logged_match
+101,QIN2022105928,2022,Style Transfer in Conditional GANs for Cross-Modality Synthesis of Brain Magnetic Resonance Images,10.1016/j.compbiomed.2022.105928,0,0,0,topical_and_citation_chasing_omits_fusion
+102,VIA202216,2022,MRI and FUNDUS Image Fusion for Improved Ocular Biometry in Ocular Proton Therapy,10.1016/j.radonc.2022.06.021,0,0,0,topical_and_citation_chasing_omits_medical
+103,Wang2023,2022,A Novel Variational Optimization Model for Medical CT and MR Image Fusion,10.1007/s11760-022-02220-4,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+104,YANG2022106210,2022,Multi-Modality Relation Attention Network for Breast Tumor Classification,10.1016/j.compbiomed.2022.106210,1,0,1,direct_logged_match
+105,ZHOU2022103717,2022,A Fusion Algorithm Based on Composite Decomposition for PET and MRI Medical Images,10.1016/j.bspc.2022.103717,0,1,1,direct_logged_match
+106,diwakar2022directive,2022,Directive Clustering Contrast-Based Multi-Modality Medical Image Fusion for Smart Healthcare System,10.1007/s13721-021-00342-2,0,1,1,direct_logged_match
+107,diwakar2022multi,2022,Multi-Modal Medical Image Fusion in NSST Domain for Internet of Medical Things,10.1007/s11042-022-13507-6,0,1,1,direct_logged_match
+108,goyal2022multi,2022,Multi-Modality Image Fusion for Medical Assistive Technology Management Based on Hybrid Domain Filtering,10.1016/j.eswa.2022.118283,0,1,1,direct_logged_match
+109,huang2022evidence,2022,Evidence Fusion with Contextual Discounting for Multi-Modality Medical Image Segmentation,10.1007/978-3-031-16443-9_39,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+110,ma2022swinfusion,2022,SwinFusion: Cross-Domain Long-Range Learning for General Image Fusion via Swin Transformer,10.1109/jas.2022.105686,0,0,0,topical_and_citation_chasing_omits_medical
+111,tang2022matr,2022,MATR: Multimodal Medical Image Fusion via Multiscale Adaptive Transformer,10.1109/tip.2022.3193288,1,1,1,direct_logged_match
+112,vs2022image,2022,Image Fusion Transformer,,0,0,0,topical_and_citation_chasing_omits_medical
+113,wang2022ignfusion,2022,IGNFusion: An Unsupervised Information Gate Network for Multimodal Medical Image Fusion,10.1109/jstsp.2022.3181717,0,1,1,direct_logged_match
+114,wang2022joint,2022,Joint Patch Clustering-Based Adaptive Dictionary and Sparse Representation for Multi-Modality Image Fusion,10.1007/s00138-022-01322-w,0,0,0,topical_and_citation_chasing_omits_medical
+115,xu2020u2fusion,2022,U2Fusion: A Unified Unsupervised Image Fusion Network,10.1109/tpami.2020.3012548,0,0,0,topical_and_citation_chasing_omits_medical
+116,zhang2022auto,2022,Automated Screening of COVID-19-Based Tongue Image on Chinese Medicine,10.1155/2022/6825576,1,0,1,direct_logged_match
+117,zhou2022attention,2022,An Attention-Based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion,,0,1,1,direct_logged_match
+118,zhu2022dualmmp,2022,DualMMP-GAN: Dual-Scale Multi-Modality Perceptual Generative Adversarial Network for Medical Image Segmentation,10.1016/j.compbiomed.2022.105387,0,0,0,topical_and_citation_chasing_omits_fusion
+119,10025845,2023,Self-Supervised Fusion for Multi-Modal Medical Images via Contrastive Auto-Encoding and Convolutional Information Exchange,10.1109/mci.2022.3223487,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+120,10093923,2023,An Improved Hybrid Network with a Transformer Module for Medical Image Fusion,10.1109/jbhi.2023.3264819,1,1,1,direct_logged_match
+121,10113165,2023,Flexible Fusion Network for Multi-Modal Brain Tumor Segmentation,10.1109/jbhi.2023.3271808,0,0,0,topical_and_citation_chasing_omits_medical
+122,HAN2023105301,2023,IE-CFRN: Information Exchange-Based Collaborative Feature Representation Network for Multi-Modal Medical Image Fusion,,0,1,1,direct_logged_match
+123,HAO2023106956,2023,MSU-Net: Multi-Scale Sensitive U-Net Based on Pixel-Edge-Region Level Collaborative Loss for Nasopharyngeal MRI Segmentation,10.1016/j.compbiomed.2023.106956,1,0,1,direct_logged_match
+124,PANIGRAHY2023104659,2023,Parameter Adaptive Unit-Linking Pulse Coupled Neural Network Based MRI–PET/SPECT Image Fusion,10.1016/j.bspc.2023.104659,0,1,1,direct_logged_match
+125,abreu20233d,2023,3D Multi-Modality Medical Imaging: Combining Anatomical and Infrared Thermal Images for 3D Reconstruction,10.3390/s23031610,0,0,0,topical_and_citation_chasing_omits_fusion
+126,cheng2023mufusion,2023,MUFusion: A General Unsupervised Image Fusion Network Based on Memory Unit,10.1016/j.inffus.2022.11.010,0,1,1,direct_logged_match
+127,ding2023m4fnet,2023,M4FNet: Multimodal Medical Image Fusion Network via Multi-Receptive-Field and Multi-Scale Feature Integration,,1,1,1,direct_logged_match
+128,dogra2023multi,2023,Multi-Modality Medical Image Fusion Based on Guided Filter and Image Statistics in Multidirectional Shearlet Transform Domain,10.1007/s12652-022-03764-6,0,1,1,direct_logged_match
+129,fan2023u,2023,U-Patch GAN: A Medical Image Fusion Method Based on GAN,10.1007/s10278-022-00696-7,1,1,1,direct_logged_match
+130,he2022fidelity,2023,Fidelity-Driven Optimization Reconstruction and Details Preserving Guided Fusion for Multi-Modality Medical Image,10.1109/tmm.2022.3185887,0,1,1,direct_logged_match
+131,li2023dfenet,2023,DFENet: A Dual-Branch Feature Enhanced Network Integrating Transformers and Convolutional Feature Learning for Multimodal Medical Image Fusion,10.1016/j.bspc.2022.104402,0,1,1,direct_logged_match
+132,li2023elfendtoendlocalglobal,2023,ELF: An End-to-End Local and Global Multimodal Fusion Framework for Glaucoma Grading,,0,0,0,topical_and_citation_chasing_omits_medical
+133,liu2023m3aemultimodalrepresentationlearning,2023,M3AE: Multimodal Representation Learning for Brain Tumor Segmentation with Missing Modalities,,0,0,0,topical_and_citation_chasing_omits_fusion
+134,xie2023mrscfusion,2023,MRSCFusion: Joint Residual Swin Transformer and Multiscale CNN for Unsupervised Multimodal Medical Image Fusion,10.1109/tim.2023.3317470,0,1,1,direct_logged_match
+135,xu2023murf,2023,MURF: Mutually Reinforcing Multi-Modal Image Registration and Fusion,10.1109/tpami.2023.3283682,0,0,0,topical_and_citation_chasing_omits_medical
+136,ye2023f,2023,F-DARTS: Foveated Differentiable Architecture Search Based Multimodal Medical Image Fusion,10.1109/tmi.2023.3283517,1,1,1,direct_logged_match
+137,zhang2023fdgnet,2023,FDGNet: A Pair Feature Difference Guided Network for Multimodal Medical Image Fusion,10.1016/j.bspc.2022.104545,0,1,1,direct_logged_match
+138,zhang2023multimodal,2023,Multimodal Image Fusion via Self-Supervised Transformer,10.1109/jsen.2023.3263336,0,0,0,topical_and_citation_chasing_omits_medical
+139,zhao2023cddfuse,2023,CDDfuse: Correlation-Driven Dual-Branch Feature Decomposition for Multi-Modality Image Fusion,10.1109/cvpr52729.2023.00572,0,1,1,direct_logged_match
+140,zhao2023ddfm,2023,DDFM: Denoising Diffusion Model for Multi-Modality Image Fusion,10.1109/iccv51070.2023.00742,0,1,1,direct_logged_match
+141,zheng2023auto,2023,Automated Multi-Modal Transformer Network (AMTNet) for 3D Medical Images Segmentation,10.1088/1361-6560/aca74c,1,0,1,direct_logged_match
+142,10.1063/5.0209009,2024,Tumor Segmentation on Brain MRI with U-Net for Multi-Modality Data,10.1063/5.0209009,0,0,0,topical_and_citation_chasing_omits_fusion
+143,10190200,2024,Gesenet: A General Semantic-Guided Network with Couple Mask Ensemble for Medical Image Fusion,10.1109/tnnls.2023.3293274,1,1,1,direct_logged_match
+144,GU2024106478,2024,Adaptive Spatial and Frequency Experts Fusion Network for Medical Image Fusion,10.1016/j.bspc.2024.106478,0,1,1,direct_logged_match
+145,LYU2024102342,2024,Multi-Modality MRI Fusion with Patch Complementary Pre-Training for Internet of Medical Things-Based Smart Healthcare,,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+146,Yan2024,2024,Multi-Modality Hierarchical Fusion Network for Lumbar Spine Segmentation with Magnetic Resonance Images,10.1007/s11768-024-00231-9,0,0,0,topical_and_citation_chasing_omits_medical
+147,chen2022corresponding,2024,A Corresponding Region Fusion Framework for Multi-Modal Cervical Lesion Detection,10.1109/tcbb.2022.3178725,0,0,0,topical_and_citation_chasing_omits_medical
+148,guo2024fuse4seg,2024,Fuse4Seg: Image-Level Fusion Based Multi-Modality Medical Image Segmentation,,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+149,han2024multi,2024,Multi-Modality Medical Image Fusion Based on Diffusion Models and Cross Attention Fusion,10.1007/978-981-96-4229-8_34,0,1,1,direct_logged_match
+150,he2024lrfnet,2024,LRFNet: A Real-Time Medical Image Fusion Method Guided by Detail Information,10.1016/j.compbiomed.2024.108381,1,1,1,direct_logged_match
+151,li2024deformation,2024,Deformation-Aware and Reconstruction-Driven Multimodal Representation Learning for Brain Tumor Segmentation with Missing Modalities,10.1016/j.bspc.2024.106012,0,0,0,topical_and_citation_chasing_omits_fusion
+152,li2024mambadfuse,2024,MambaDFuse: A Mamba-Based Dual-Phase Model for Multi-Modality Image Fusion,,0,1,1,direct_logged_match
+153,liu2024coconet,2024,Coconet: Coupled Contrastive Learning Network with Multi-Level Feature Ensemble for Multi-Modality Image Fusion,10.1007/s11263-023-01952-1,0,1,1,direct_logged_match
+154,liu2024task,2024,"A Task-Guided, Implicitly-Searched and Meta-Initialized Deep Model for Image Fusion",10.1109/tpami.2024.3382308,0,0,0,topical_and_citation_chasing_omits_medical
+155,mu2023learning,2024,Learning to Search a Lightweight Generalized Network for Medical Image Fusion,10.1109/tcsvt.2023.3342808,0,1,1,direct_logged_match
+156,tang2024drmf,2024,DRMF: Degradation-Robust Multi-Modal Image Fusion via Composable Diffusion Prior,10.1145/3664647.3681064,0,1,1,direct_logged_match
+157,tang2024fatfusion,2024,FATFusion: A Functional--Anatomical Transformer for Medical Image Fusion,,0,1,1,direct_logged_match
+158,tang2024new,2024,A New Automated Prognostic Prediction Method Based on Multi-Sequence Magnetic Resonance Imaging for Hepatic Resection of Colorectal Cancer Liver Metastases,10.1109/jbhi.2024.3350247,0,0,0,topical_and_citation_chasing_omits_fusion
+159,yang2024etsclevidencetheorybasedsupervised,2024,ETSCL: An Evidence Theory-Based Supervised Contrastive Learning Framework for Multi-Modal Glaucoma Grading,,0,0,0,topical_and_citation_chasing_omits_fusion
+160,yi2024diff,2024,Diff-IF: Multi-Modality Image Fusion via Diffusion Model with Fusion Knowledge Prior,10.1016/j.inffus.2024.102450,0,1,1,direct_logged_match
+161,zhao2023tufusion,2024,TUFusion: A Transformer-Based Universal Fusion Algorithm for Multimodal Images,10.1109/tcsvt.2023.3296745,0,0,0,topical_and_citation_chasing_omits_medical
+162,zhao2024equivariant,2024,Equivariant Multi-Modality Image Fusion,10.1109/cvpr52733.2024.02448,0,0,0,topical_and_citation_chasing_omits_medical
+163,zhao2024evidence,2024,Evidence Modeling for Reliability Learning and Interpretable Decision-Making under Multi-Modality Medical Image Segmentation,10.1016/j.compmedimag.2024.102422,1,1,1,direct_logged_match
+164,zhou2024an,2024,An Adaptive and Lightweight YOLOv5 Detection Model for Lung Tumor in PET/CT Images,10.1038/s41598-024-79786-1,0,0,0,topical_and_citation_chasing_omits_fusion
+165,zhou2024multimodal,2024,Multimodal Medical Image Fusion Network Based on Target Information Enhancement,10.1109/access.2024.3402965,0,1,1,direct_logged_match
+166,He2025,2025,A Hierarchical Multi-Channel Multi-Modality Fusion Strategy for Integrating Digital Mammography and Synthesized Digital Breast Tomosynthesis for Breast Mass Discrimination,10.1007/s40747-025-02013-5,0,0,0,topical_and_citation_chasing_omits_medical
+167,Hu2025,2025,A Dual-Stream Feature Decomposition Network with Weight Transformation for Multi-Modality Image Fusion,10.1038/s41598-025-92054-0,1,0,1,direct_logged_match
+168,bai2025refusion,2025,ReFusion: Learning Image Fusion from Reconstruction with Learnable Loss via Meta-Learning,10.1007/s11263-024-02256-8,0,0,0,topical_and_citation_chasing_omits_medical
+169,dong2025dual,2025,Dual-Teacher Self-Distillation Registration for Multi-Modality Medical Image Fusion,,0,1,1,direct_logged_match
+170,dong2025fusion,2025,A Fusion Network for Multi-Modality Medical Image Registration with Progressive Feature Alignment,10.1016/j.knosys.2025.113427,0,1,1,direct_logged_match
+171,fan2025tfefusion,2025,TFEFusion: Targeted Feature Extraction Model for Multimodal Medical Image Fusion,10.1016/j.bspc.2025.107748,0,1,1,direct_logged_match
+172,guo2025multi,2025,Multi-Modality Medical Image Segmentation via Adversarial Learning with CV Energy Functional,10.1016/j.eswa.2025.127467,0,0,0,topical_and_citation_chasing_omits_fusion
+173,he2025dm,2025,DM-FNet: Unified Multimodal Medical Image Fusion via Diffusion Process-Trained Encoder-Decoder,10.1109/tmm.2025.3613156,0,1,1,direct_logged_match
+174,huang2025deep,2025,Deep Evidential Fusion with Uncertainty Quantification and Reliability Learning for Multimodal Medical Image Segmentation,10.1016/j.inffus.2024.102648,0,0,0,topical_and_citation_chasing_outside_phrase_or_index
+175,kang2025multi,2025,Multi-Modality Uncertainty for Medical Image Segmentation,10.1109/nnice64954.2025.11064419,0,0,0,topical_and_citation_chasing_omits_fusion
+176,lei2025mlfuse,2025,MLFuse: Multi-Scenario Feature Joint Learning for Multi-Modality Image Fusion,10.1109/tmm.2025.3535355,0,1,1,direct_logged_match
+177,li2025bsafusion,2025,BSAFusion: A Bidirectional Stepwise Feature Alignment Network for Unaligned Medical Image Fusion,10.1609/aaai.v39i5.32499,0,1,1,direct_logged_match
+178,mei2025multi,2025,Multi-Modality Medical Image Fusion by Edge Supervising and Multi-Scale Attention Features Extraction,10.1007/s11227-025-07601-3,0,1,1,direct_logged_match
+179,qu2025diffusion,2025,Diffusion-Driven Multi-Modality Medical Image Fusion,10.1007/s11517-025-03300-6,1,1,1,direct_logged_match
+180,qu2025entropy,2025,Entropy-Aware Dynamic Path Selection Network for Multi-Modality Medical Image Fusion,10.1016/j.inffus.2025.103312,0,1,1,direct_logged_match
+181,song2024cross,2025,Cross-Modality Interaction Network for Medical Image Fusion,10.1109/tce.2024.3412879,0,1,1,direct_logged_match
+182,su2025unifuse,2025,UniFuse: A Unified All-in-One Framework for Multi-Modal Medical Image Fusion under Diverse Degradations and Misalignments,,0,1,1,direct_logged_match
+183,tan2020multimodal,2025,Multimodal Medical Image Fusion Algorithm in the Era of Big Data,10.1007/s00521-020-05173-2,0,1,1,direct_logged_match
+184,tang2025c2rf,2025,C2RF: Bridging Multi-Modal Image Registration and Fusion via Commonality Mining and Contrastive Learning,10.1007/s11263-025-02427-1,0,0,0,topical_and_citation_chasing_omits_medical
+185,wang2025mtg,2025,Multi-Text Guidance Is Important: Multi-Modality Image Fusion via Large Generative Vision-Language Model,10.1007/s11263-025-02409-3,0,1,1,direct_logged_match
+186,wei2025mainet,2025,MAINet: Modality-Aware Interaction Network for Medical Image Fusion,,0,1,1,direct_logged_match
+187,xie2024mactfusion,2025,MACTFusion: Lightweight Cross Transformer for Adaptive Multimodal Medical Image Fusion,10.1109/jbhi.2024.3391620,1,1,1,direct_logged_match
+188,zhang2024prototype,2025,Prototype-Driven and Multiexpert Integrated Multimodal MR Brain Tumor Image Segmentation,10.1109/tim.2024.3500067,0,0,0,topical_and_citation_chasing_omits_fusion
+189,zhao2025dmcmfuse,2025,DMCMFuse: A Dual-Phase Model via Multi-Dimensional Cross-Scanning State Space Model for Multi-Modality Medical Image Fusion,10.1016/j.displa.2025.103056,0,1,1,direct_logged_match
+190,zheng2025asymmetric,2025,Asymmetric Adaptive Heterogeneous Network for Multi-Modality Medical Image Segmentation,10.1109/tmi.2025.3526604,1,0,1,direct_logged_match
+191,wei2026hcfmanet,2026,HCFMaNet: A Novel Holistic Cross-Modal Fusion Mamba Network for Multi-Modal Medical Image Fusion,10.1109/tmm.2026.3660130,0,1,1,direct_logged_match
+192,xu2025flexid,2026,FlexiD-Fuse: Flexible Number of Inputs Multi-Modal Medical Image Fusion Based on Diffusion Model,10.1016/j.eswa.2025.128895,0,1,1,direct_logged_match

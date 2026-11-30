@@ -42,7 +42,7 @@ Reproduced from the manuscript. The paper title links to the DOI; rows without a
 | [CS-PCA](https://doi.org/10.1007/s12065-020-00551-0) | 2021 | MRI DW-FLAIR, DW-T1, FLAIR-T1, DW-FLAIR-T1 | CS, PCA, Tsallis WSS | ISLES 2015 | DSC, JI, PR, AC, SE | Benchmark |
 | [DCT](https://doi.org/10.1109/wiecon-ece54711.2021.9829686) | 2021 | CT-MRI | DWT, DCT | Private | MSE, AG, PSNR, EN, SD, SNR | Unclear |
 | [Lambert](https://doi.org/10.1016/j.radonc.2022.06.021) | 2022 | MRI-Fundus | 2D-3D Lambert | Private | NCC, VR, AR, distance, visual evaluation | Unclear |
-| [Variational optimization](https://doi.org/10.1007/s11760-022-02220-4) | 2022 | CT-MRI | Variational optimization fusion | Harvard Whole Brain Atlas | MI, Q_W , Q^G | Benchmark |
+| [Variational optimization](https://doi.org/10.1007/s11760-022-02220-4) | 2022 | CT-MRI | Variational optimization fusion | AANLIB | MI, Q_W , Q^G | Benchmark |
 | [IST-NSST](https://doi.org/10.1016/j.bspc.2022.103717) | 2022 | PET-CT | WAGLE, IST | AANLIB | VIF, EDGE, FD, AG, SF, SD | Unclear |
 | [CDF 9/7 NSST](https://doi.org/10.18280/ts.390432) | 2022 | CT-MRI, MRI-PET, MRI-SPECT | CDF 9/7 NSST, MPCNN | AANLIB | VIF, SS, EN, SD | Unclear |
 | [SIFI](https://doi.org/10.1016/j.bspc.2022.103762) | 2022 | CT-MRI, MRI T1-T2, MRI-Gad-T2 | SIFS, fuzzy set | AANLIB | AG, MI, Entropy, SD, Mean, visual evaluation | Unclear |
