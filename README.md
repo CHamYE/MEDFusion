@@ -41,7 +41,7 @@ The repository is meant to be **checked**, not just browsed: the per-study extra
 
 ## 🆕 Updates
 
-- **2026-11** — Archived two-database PubMed and OpenAlex retrieval logs and 192-study reconciliation in [`search_audit/`](search_audit/README.md); updated Fig. 1; added the [Table 8](tables/table8_selection_matrix.md) condition-to-configuration selection matrix (ordering resource Tables 9–11); harmonized AANLIB labels in Table 3; and expanded empirical exemplars in `Applications/`.
+- **2026-11** — Archived two-database PubMed and OpenAlex retrieval logs and 192-study reconciliation in [`search_audit/`](search_audit/README.md); updated Fig. 1; added the [Table 8](tables/table8_selection_matrix.md) condition-to-configuration selection matrix (ordering resource Tables 9–11); harmonized AANLIB and modality labels in Tables 3 and 4; and expanded empirical exemplars in `Applications/`.
 - **2026-10** — Repository structured to mirror the manuscript sections; Markdown and CSV table exports released in [`tables/`](tables/README.md); `studies_metric_coding.csv` released (192 studies, 23 columns) to reproduce Fig. 9.
 - **2026-09** — Link audit completed; verification date recorded in the manuscript captions and Section 6.
 

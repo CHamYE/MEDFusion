@@ -37,7 +37,7 @@ Reproduced from the manuscript. The paper title links to the DOI; rows without a
 | NSCT | 2019 | CT-MRI, MRI-PET, SPECT-MRI | NSCT, YUV Transform | AANLIB | TE, IE, Q^AB/F, Q_P, MI, Q_Y, Q_CB, VIF | Unclear |
 | [MCFO](https://doi.org/10.1007/s11042-019-7552-1) | 2019 | MRI-PET, CT-PET, MRI-CT | DWT, MCFO, PCA | MedPix Dataset | AVG, L, C, STD, E, PSNR, Q^AB/F | Unclear |
 | [NSST-SPCNN](https://doi.org/10.1109/jsen.2019.2948783) | 2020 | CT-MRI, CT, MRI | NSST, SPCNN , RE, EOG | Private | SD, EN, MI, SF, Q_G, Q_CB | Unclear |
-| [FCM-PCA CNN](https://doi.org/10.1109/tim.2019.2933341) | 2019 | CT-MRI, PET-MRI, SPECT-MRI | CNN, FCM, PCA | AANLIIB | EN, MI, STD, UIQI, FMI, SF | Unclear |
+| [FCM-PCA CNN](https://doi.org/10.1109/tim.2019.2933341) | 2019 | CT-MRI, PET-MRI, SPECT-MRI | CNN, FCM, PCA | AANLIB | EN, MI, STD, UIQI, FMI, SF | Unclear |
 | [Multi-level fusion](https://doi.org/10.1109/jbhi.2019.2956354) | 2020 | PET-CT | Image-, matrix-and feature-levels fusion | TCIA | C-index, Spearman, log-rank p, Kaplan-Meier | Unclear (multicenter design) |
 | [IVD-Net](https://doi.org/10.1007/978-3-030-13736-6_11) | 2019 | MRI multi-sequence | U-Net, HyperDenseNet, Inception | MICCAI 2018 challenge | DSC | Unclear |
 | Patch CNN | 2019 | PET-CT-MRI T1, PET-CT-MRI T2 | multi-stage CNN fusion | STS | DSC, Acc | Unclear |
@@ -78,7 +78,7 @@ Reproduced from the manuscript. The paper title links to the DOI; rows without a
 | [IGNFusion](https://doi.org/10.1109/jstsp.2022.3181717) | 2022 | CT-MR T1, PET-MRI T2 | VGG-16, MSCAFM/MSCAFM, IGM, SSW | AANLIB | NMI, Q^AB/F, Q_Y, UQI | Unclear |
 | [DB-NSCT](https://doi.org/10.1007/s13721-021-00342-2) | 2022 | CT-MRI, MRI-PET | NSCT, Davies-Bouldin | AANLIB | MI, SSIM, Q^AB/F | Unclear |
 | [FDO](https://doi.org/10.1109/tmm.2022.3185887) | 2023 | MRI-PET | SVD, WMC, FDO, DPGF | AANLIB | AVG, MI, Q^AB/F, VIF, SSIM, PSNR | Unclear |
-| [COVID-19 CNN](https://doi.org/10.1155/2022/6825576) | 2022 | CT-X ray | AlexNet, Vgg16, GoogLeNet | Private | ACC, SEN, SPEC, MCC, AUC | Unclear |
+| [COVID-19 CNN](https://doi.org/10.1155/2022/6825576) | 2022 | CT–tongue, X-ray–tongue | AlexNet, Vgg16, GoogLeNet | Private | ACC, SEN, SPEC, MCC, AUC | Unclear |
 | [CRFNet](https://doi.org/10.1109/tcbb.2022.3178725) | 2024 | Acetic-acid–iodine colposcopy | Proposal shifting; corresponding channel attention | Private | Average precision | Unclear |
 | [ST-cGAN](https://doi.org/10.1016/j.compbiomed.2022.105928) | 2022 | MRI T1-T2 | cGAN | IXI | PSNR, SSIM, FSIM, MMD | Unclear |
 | [MUM-Net](https://doi.org/10.1109/jbhi.2022.3140236) | 2022 | MRI-US | MUM-Net, Disentangling modality features | Private | AUC, ACC, SENS, SPEC, PREC, Grad-CAM | Unclear |

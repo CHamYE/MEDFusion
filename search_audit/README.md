@@ -19,7 +19,7 @@ This directory archives the strictly date-bounded two-database query records, an
 | Direct logged matches in the 192-study catalog | 117 | `60.9%` (`27` PubMed, `105` OpenAlex with overlap) |
 | Three-concept topical queries and citation chasing track | 75 | `39.1%` (`22` omit `"fusion"`, `38` omit `"medical"`, `15` outside exact phrase or index) |
 | Unique candidate studies assessed at full-text / extraction level | 238 | `236` collaborative workbook entries minus `8` internal duplicates (`5` cross-team overlaps reconciled; `1` level disagreement resolved) plus `10` additional primary studies |
-| Excluded from primary catalog | 46 | `19` retained only as contextual/boundary citations; `27` excluded completely (`1` retracted, `1` inaccessible full text, `1` review, `2` out-of-scope domain or reconstruction, `22` incomplete or unretained legacy records) |
+| Excluded from primary catalog | 46 | `19` retained only as contextual/boundary citations; `27` excluded completely (`1` retracted, `1` inaccessible full text without verifiable details, `1` review, `2` out-of-scope domain or reconstruction, `22` incomplete or unretained legacy records) |
 | Cataloged primary MMIF corpus (Tables 3–5) | 192 | Spanning `211` configuration entries across data, feature, and decision levels |
 
 ## Quick Check
