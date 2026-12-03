@@ -6,7 +6,7 @@ This folder mirrors Section 6 of the survey. It separates five kinds of resource
 
 | Folder | Content | Manuscript |
 |---|---|---|
-| [`Datasets/`](Datasets/dataset_list.md) | Ten core radiological datasets plus four adjacent cross-scale/registration-free datasets | Section 6.2, Table 10 |
+| [`Datasets/`](Datasets/dataset_list.md) | Ten core radiological datasets plus four adjacent non-voxel-grid datasets | Section 6.2, Table 10 |
 | [`Data_Preprocessing/`](Data_Preprocessing/tool_list.md) | Registration, resampling, normalization, ROI handling | Section 6.1 |
 | [`Model_design_and_training_frameworks/`](Model_design_and_training_frameworks/mdtf_list.md) | Frameworks for building and training fusion models | Section 6.3 |
 | [`Evaluation_and_visualization/`](Evaluation_and_visualization/evalvisual_list.md) | Metrics, statistical testing, figures | Section 6.4 |

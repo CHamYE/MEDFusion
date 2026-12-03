@@ -43,4 +43,4 @@ Every method entry records the modalities, the fusion level, the reported metric
 
 Where a study spans more than one level, it appears under each level and is counted once per metric family in the corpus statistics. The per-study extraction is released in [`studies_metric_coding.csv`](../studies_metric_coding.csv).
 
-**Scope and correspondence premise.** The spatial taxonomy assumes sources share a common voxel grid or anatomical template; cross-scale and registration-free settings fall outside the spatial catalog, and condition-specific guidance is summarized in [Table 8](../tables/table8_selection_matrix.md).
+**Scope and correspondence premise.** The spatial taxonomy assumes sources share a common voxel grid or anatomical template; cross-scale, unregistered, and 2D–3D view-to-volume settings fall outside the spatial catalog, and condition-specific guidance is summarized in [Table 8](../tables/table8_selection_matrix.md).
