@@ -13,7 +13,7 @@ Every table in the manuscript is reproduced here in Markdown so that the reposit
 | 7. Reported quantitative results (GLIS-RT) | [table7_reported_quantitative.md](table7_reported_quantitative.md) | 16 | — |
 | 8. Selection guidance matrix | [table8_selection_matrix.md](table8_selection_matrix.md) | 7 | — |
 | 9. Software components and records | [table9_tools.md](table9_tools.md) | 17 | — |
-| 10. Public datasets | [table10_datasets.md](table10_datasets.md) | 10 | — |
+| 10. Public datasets | [table10_datasets.md](table10_datasets.md) | 14 (10 core + 4 adjacent) | — |
 | 11. Evaluation system | [table11_evaluation.md](table11_evaluation.md) | 7 dimensions | — |
 
 ## 🗒️ Notes on the conversion

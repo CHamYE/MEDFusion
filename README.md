@@ -36,11 +36,12 @@ The repository is meant to be **checked**, not just browsed: the per-study extra
 | **4** clinical translation directions | Interpretable, generative, robust, lightweight |
 | **4** downstream tasks | Generation, segmentation, detection, classification |
 | **13** metric families | Frequency analysis in Fig. 9 |
-| **10** datasets · **17** tools | Tables 10 and 9 |
+| **14** datasets (10 core + 4 adjacent) · **17** tools | Tables 10 and 9 |
 | **11** manuscript tables | Reproduced in [`tables/`](tables/README.md) |
 
 ## 🆕 Updates
 
+- **2026-12** — Standardized Fig. 1 typography and layout; expanded [Table 10](tables/table10_datasets.md) and [`Open_Source/Datasets/`](Open_Source/Datasets/dataset_list.md) with four adjacent cross-scale and registration-free datasets (`derm7pt`, `MILK10k`, `PAD-UFES-20`, `SERV-CT`).
 - **2026-11** — Archived two-database PubMed and OpenAlex retrieval logs and 192-study reconciliation in [`search_audit/`](search_audit/README.md); updated Fig. 1; added the [Table 8](tables/table8_selection_matrix.md) condition-to-configuration selection matrix (ordering resource Tables 9–11); harmonized AANLIB and modality labels in Tables 3 and 4; and expanded empirical exemplars in `Applications/`.
 - **2026-10** — Repository structured to mirror the manuscript sections; Markdown and CSV table exports released in [`tables/`](tables/README.md); `studies_metric_coding.csv` released (192 studies, 23 columns) to reproduce Fig. 9.
 - **2026-09** — Link audit completed; verification date recorded in the manuscript captions and Section 6.
@@ -137,7 +138,7 @@ All eleven manuscript tables are reproduced in [`tables/`](tables/README.md). Ta
 | [7](tables/table7_reported_quantitative.md) | Reported quantitative results (GLIS-RT) | 16 |
 | [8](tables/table8_selection_matrix.md) | Selection guidance linking study conditions to MMIF configurations | 7 |
 | [9](tables/table9_tools.md) | Software components and reproducibility records | 17 |
-| [10](tables/table10_datasets.md) | Public datasets | 10 |
+| [10](tables/table10_datasets.md) | Public datasets | 14 (10 core + 4 adjacent) |
 | [11](tables/table11_evaluation.md) | Evaluation system | 7 dimensions |
 
 ## 🗂️ Study corpus and metric extraction

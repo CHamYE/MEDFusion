@@ -6,7 +6,7 @@ Junxin Chen, Zhiheng Ye, Mingzhi Wang, Jiawei Zhang, Jun Mou, Xu Xu, Yongfei Wu,
 
 ## 📄 Files
 
-- [`MEDFusion.pdf`](MEDFusion.pdf) — the full manuscript PDF (51 pages, including all 11 tables and references).
+- [`MEDFusion.pdf`](MEDFusion.pdf) — the full manuscript PDF (52 pages, including all 11 tables and references).
 - [`paper.md`](paper.md) — this index file.
 
 ## 📌 What the paper covers
