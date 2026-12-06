@@ -108,7 +108,7 @@ Reproduced from the manuscript so that the repository can be read without the PD
 
 | Figure | Content | Where it is used |
 |---|---|---|
-| [Fig. 1](assets/fig1.png) | Deduplicated PubMed & OpenAlex trend (1988–2026) and reconciliation workflow | Section 1.3 & [`search_audit/`](search_audit/README.md) |
+| [Fig. 1](assets/fig1.png) | Deduplicated PubMed & OpenAlex trend (1988–2026) and reconciliation workflow | Section 1.2 & [`search_audit/`](search_audit/README.md) |
 | [Fig. 2](assets/fig2.png) | Three fusion hierarchies | [Technical_System](Technical_System/README.md) |
 | [Fig. 3](assets/fig3.png) | Overall MMIF pipeline | [Technical_System](Technical_System/README.md) |
 | [Fig. 4](assets/fig4.png) | Interpretable fusion | [Interpretable_Fusion](Extended_Techniques/Interpretable_Fusion/README.md) |

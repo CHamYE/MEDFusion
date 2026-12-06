@@ -1,6 +1,6 @@
 # Multi-Database Retrieval Audit and Corpus Reconciliation
 
-This directory archives the strictly date-bounded two-database query records, anonymized full-text screening counts, summary JSON, and study-level reconciliation underlying **Section 1.3** and **Fig. 1** of the survey (`January 1, 1988 to March 17, 2026`).
+This directory archives the strictly date-bounded two-database query records, anonymized full-text screening counts, summary JSON, and study-level reconciliation underlying **Section 1.2** and **Fig. 1** of the survey (`January 1, 1988 to March 17, 2026`).
 
 ## Files
 

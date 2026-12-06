@@ -6,7 +6,7 @@ Junxin Chen, Zhiheng Ye, Mingzhi Wang, Jiawei Zhang, Jun Mou, Xu Xu, Yongfei Wu,
 
 ## 📄 Files
 
-- [`MEDFusion.pdf`](MEDFusion.pdf) — the full manuscript PDF (52 pages, including all 11 tables and references).
+- [`MEDFusion.pdf`](MEDFusion.pdf) — the full manuscript PDF (53 pages, including all 11 tables and references).
 - [`paper.md`](paper.md) — this index file.
 
 ## 📌 What the paper covers
@@ -17,7 +17,7 @@ The survey organizes medical image fusion along three axes: input composition, f
 
 | Manuscript section | Repository folder |
 |---|---|
-| Section 1.3, retrieval audit | [`search_audit/`](../search_audit/README.md) |
+| Section 1.2, retrieval audit | [`search_audit/`](../search_audit/README.md) |
 | Section 3, fusion paradigms | [`Technical_System/`](../Technical_System/README.md) |
 | Section 4, emerging directions | [`Extended_Techniques/`](../Extended_Techniques/README.md) |
 | Section 5, clinical applications | [`Applications/`](../Applications/readme.md) |

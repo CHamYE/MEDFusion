@@ -11,7 +11,7 @@ This folder mirrors Section 6 of the survey. It separates five kinds of resource
 | [`Model_design_and_training_frameworks/`](Model_design_and_training_frameworks/mdtf_list.md) | Frameworks for building and training fusion models | Section 6.3 |
 | [`Evaluation_and_visualization/`](Evaluation_and_visualization/evalvisual_list.md) | Metrics, statistical testing, figures | Section 6.4 |
 | [`Deployment_and_inference/`](Deployment_and_inference/DeployInfer_list.md) | Export, optimization, packaging | Section 6.1 & Table 9 |
-| [`../search_audit/`](../search_audit/README.md) | Logged PubMed & OpenAlex query records and 192-study reconciliation | Section 1.3, Fig. 1 |
+| [`../search_audit/`](../search_audit/README.md) | Logged PubMed & OpenAlex query records and 192-study reconciliation | Section 1.2, Fig. 1 |
 
 ![Evaluation metric frequency](../assets/fig9.png)
 
