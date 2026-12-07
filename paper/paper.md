@@ -11,7 +11,7 @@ Junxin Chen, Zhiheng Ye, Mingzhi Wang, Jiawei Zhang, Jun Mou, Xu Xu, Yongfei Wu,
 
 ## 📌 What the paper covers
 
-The survey organizes medical image fusion along three axes: input composition, fusion stage (data, feature, decision), and output purpose (fused-image generation, segmentation, detection, classification), together with downstream clinical applications, evaluation methodology, a consolidated method-selection matrix ([Table 8](../tables/table8_selection_matrix.md)), open resources, and reproducibility requirements. It reports a structured corpus of 192 studies, a metric-frequency analysis, and a logged multi-database retrieval audit across PubMed and OpenAlex ([`search_audit/`](../search_audit/README.md)).
+The survey organizes medical image fusion along three axes: input composition, fusion stage (data, feature, decision), and output purpose (fused-image generation, segmentation, detection, classification), together with downstream clinical applications, evaluation methodology, a consolidated method-selection matrix ([Table 8](../tables/table8_selection_matrix.md)), open resources, and reproducibility requirements. It reports a structured corpus of 193 studies, a metric-frequency analysis, and a logged multi-database retrieval audit across PubMed and OpenAlex ([`search_audit/`](../search_audit/README.md)).
 
 ## 🗺️ Repository map
 

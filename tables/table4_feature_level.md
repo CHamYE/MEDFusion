@@ -60,7 +60,7 @@ Reproduced from the manuscript. The paper title links to the DOI; rows without a
 | [Bilevel fusion](https://doi.org/10.1109/tip.2020.3043125) | 2021 | CT-MRI, MRI-SPECT | CNN, Transformer bilevel optimization | AANLIB | VIF, AG, EN, SF, SCD, Q^AB/F | Unclear |
 | [DDcGAN](https://doi.org/10.1109/tip.2020.2977573) | 2020 | MRI-PET | DDcGAN, dual-discriminator | AANLIB | EN, MG, SF, SD, PSNR, CC, SSIM, VIF | Benchmark |
 | [DBED](https://doi.org/10.1007/s00521-020-05421-5) | 2021 | CT-MRT, MRGAD-MRT, CT-MRPD | GAN, DBED | AANLIB | MI, SSIM, NCIE, Chen-Blum, visual evaluation | Benchmark |
-| [NSCT-Xception](https://doi.org/10.4103/jmp.jmp_14_21) | 2021 | MRI, CT | NSCT, Xception image reconstruction | Imagefusion.org, AANLIB | API, EN, AG, MI, FS, CC, SF, RMSE, PSNR | Benchmark |
+| [NSCT-Xception](https://doi.org/10.1007/s12652-020-02386-0) | 2021 | MRI, CT | NSCT, Xception image reconstruction | Imagefusion.org, AANLIB | API, EN, AG, MI, FS, CC, SF, RMSE, PSNR | Benchmark |
 | [EMFusion](https://doi.org/10.1016/j.inffus.2021.06.001) | 2021 | CT, MRI, PET, SPECT | FusionNet, CNN | AANLIB | SSIM, PSNR, CC, VIF | Benchmark |
 | [EOA Gabor energy](https://doi.org/10.1016/j.bspc.2021.102696) | 2021 | MRI-PET | DSWT, FR-MGE, EOA | AANLIB | ALI, CI, S, Q^AB/F, VIFF, FMI | Unclear |
 | [BMGAN](https://doi.org/10.1109/tmi.2021.3107013) | 2021 | MRI-PET | 3D Dense-UNet, GAN | ADNI, OASIS-3, TCIA | MAE, PSNR, MS-SSIM, FID | Unclear |

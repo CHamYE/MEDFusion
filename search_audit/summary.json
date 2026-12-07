@@ -51,14 +51,14 @@
     "2025": 713,
     "2026": 235
   },
-  "corpus_192_coverage": {
-    "total_corpus_studies": 192,
-    "pubmed_hits": 27,
-    "openalex_hits": 105,
-    "any_of_two_hits": 117,
-    "any_of_two_pct": 60.9,
+  "corpus_193_coverage": {
+    "total_corpus_studies": 193,
+    "pubmed_hits": 28,
+    "openalex_hits": 106,
+    "any_of_two_hits": 118,
+    "any_of_two_pct": 61.1,
     "supplemental_count": 75,
-    "supplemental_pct": 39.1,
+    "supplemental_pct": 38.9,
     "supplemental_breakdown": {
       "omitting_fusion": 22,
       "retaining_fusion_omitting_medical": 38,
@@ -72,18 +72,19 @@
     "unique_workbook_studies": 228,
     "subsequent_additions": 10,
     "total_full_text_assessed": 238,
-    "included_primary_catalog": 192,
-    "excluded_from_primary_catalog": 46,
-    "retained_contextual_citations": 19,
-    "excluded_completely": 27,
+    "included_primary_catalog": 193,
+    "excluded_from_primary_catalog": 45,
+    "retained_contextual_citations": 7,
+    "excluded_completely": 38,
     "excluded_completely_breakdown": {
       "retracted": 1,
-      "inaccessible_full_text": 1,
-      "review_non_primary": 1,
-      "out_of_scope_domain_or_reconstruction": 2,
-      "incomplete_or_unretained_legacy": 22
+      "inaccessible_full_text": 2,
+      "out_of_scope_non_medical": 6,
+      "out_of_scope_clinical_tabular_or_omics": 4,
+      "out_of_scope_single_modality_or_reconstruction": 2,
+      "incomplete_or_unretained_legacy": 23
     },
-    "cross_author_overlaps_reconciled": 5,
+    "cross_author_overlaps_reconciled": 3,
     "fusion_level_disagreements_resolved": 1
   },
   "note": "Two-database audit (PubMed PDAT & EDAT <= 2026/03/17; OpenAlex title_and_abstract phrase search <= 2026-03-17); deduplicated by normalized DOI and compact title."

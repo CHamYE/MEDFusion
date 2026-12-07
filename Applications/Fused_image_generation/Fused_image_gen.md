@@ -10,7 +10,7 @@ Source-referenced measures (MI, Q^AB/F, SSIM, VIF, SCD), output statistics (EN, 
 
 ![Metric frequency in the corpus](../../assets/fig9.png)
 
-*Figure 9 of the manuscript: application frequency of the 13 metric families over 192 studies.*
+*Figure 9 of the manuscript: application frequency of the 13 metric families over 193 studies.*
 
 ## Representative studies
 

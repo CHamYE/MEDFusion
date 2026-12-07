@@ -8,7 +8,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-2a9d8f.svg)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/CHamYE/MEDFusion?style=social)](https://github.com/CHamYE/MEDFusion)
-[![Studies](https://img.shields.io/badge/studies-192-1d4e89)](studies_metric_coding.csv)
+[![Studies](https://img.shields.io/badge/studies-193-1d4e89)](studies_metric_coding.csv)
 [![Tables](https://img.shields.io/badge/manuscript%20tables-11-1d4e89)](tables/README.md)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2a9d8f)](.github/CONTRIBUTING.md)
 
@@ -30,7 +30,7 @@ The repository is meant to be **checked**, not just browsed: the per-study extra
 
 | | |
 |---|---|
-| **192** studies · **211** table entries | Corpus of the survey, cataloged in Tables 3–5 |
+| **193** studies · **211** table entries | Corpus of the survey, cataloged in Tables 3–5 |
 | **3,944** unique logged records | Deduplicated PubMed & OpenAlex audit (`1988–2026`), archived in [`search_audit/`](search_audit/README.md) |
 | **3** fusion levels | Data, feature, decision |
 | **4** clinical translation directions | Interpretable, generative, robust, lightweight |
@@ -41,9 +41,9 @@ The repository is meant to be **checked**, not just browsed: the per-study extra
 
 ## 🆕 Updates
 
-- **2026-12** — Standardized Fig. 1 typography and layout; expanded [Table 10](tables/table10_datasets.md) and [`Open_Source/Datasets/`](Open_Source/Datasets/dataset_list.md) with four adjacent cross-scale and view-to-volume datasets (`derm7pt`, `MILK10k`, `PAD-UFES-20`, `SERV-CT`).
-- **2026-11** — Archived two-database PubMed and OpenAlex retrieval logs and 192-study reconciliation in [`search_audit/`](search_audit/README.md); updated Fig. 1; added the [Table 8](tables/table8_selection_matrix.md) condition-to-configuration selection matrix (ordering resource Tables 9–11); harmonized AANLIB and modality labels in Tables 3 and 4; and expanded empirical exemplars in `Applications/`.
-- **2026-10** — Repository structured to mirror the manuscript sections; Markdown and CSV table exports released in [`tables/`](tables/README.md); `studies_metric_coding.csv` released (192 studies, 23 columns) to reproduce Fig. 9.
+- **2026-12** — Standardized Fig. 1 typography and layout; released anonymized 238-candidate screening audit in [`search_audit/`](search_audit/README.md); expanded [Table 10](tables/table10_datasets.md) and [`Open_Source/Datasets/`](Open_Source/Datasets/dataset_list.md) with four adjacent cross-scale and view-to-volume datasets (`derm7pt`, `MILK10k`, `PAD-UFES-20`, `SERV-CT`).
+- **2026-11** — Archived two-database PubMed and OpenAlex retrieval logs and 193-study reconciliation in [`search_audit/`](search_audit/README.md); updated Fig. 1; added the [Table 8](tables/table8_selection_matrix.md) condition-to-configuration selection matrix (ordering resource Tables 9–11); harmonized AANLIB and modality labels in Tables 3 and 4; and expanded empirical exemplars in `Applications/`.
+- **2026-10** — Repository structured to mirror the manuscript sections; Markdown and CSV table exports released in [`tables/`](tables/README.md); `studies_metric_coding.csv` released (193 studies, 23 columns) to reproduce Fig. 9.
 - **2026-09** — Link audit completed; verification date recorded in the manuscript captions and Section 6.
 
 ## 🧭 Contents
@@ -71,9 +71,9 @@ MEDFusion/
 ├── CITATION.cff                     # Machine-readable citation metadata
 ├── LICENSE                          # MIT
 ├── .github/CONTRIBUTING.md          # Entry template and review rules
-├── studies_metric_coding.csv        # Per-study extraction behind Fig. 9 (192 studies)
+├── studies_metric_coding.csv        # Per-study extraction behind Fig. 9 (193 studies)
 ├── studies_metric_coding.xlsx
-├── search_audit/                    # Logged PubMed/OpenAlex records & 192-study reconciliation
+├── search_audit/                    # Logged PubMed/OpenAlex records, 238-candidate screening audit & 193-study reconciliation
 ├── assets/                          # Banner and figures reproduced from the manuscript
 ├── tables/                          # All eleven manuscript tables (3–5 also as CSV)
 ├── paper/                           # Manuscript PDF
@@ -116,7 +116,7 @@ Reproduced from the manuscript so that the repository can be read without the PD
 | [Fig. 6](assets/fig6.png) | Robust fusion | [Low-quality data](Extended_Techniques/Low-quality_data-adaptive_fusion/readme.md) |
 | [Fig. 7](assets/fig7.png) | Lightweight fusion | [Lightweight fusion](Extended_Techniques/Lightweight_generalized_fusion/readme.md) |
 | [Fig. 8](assets/fig8.png) | Downstream applications | [Applications](Applications/readme.md) |
-| [Fig. 9](assets/fig9.png) | Metric frequency over 192 studies | [Open_Source](Open_Source/README.md) |
+| [Fig. 9](assets/fig9.png) | Metric frequency over 193 studies | [Open_Source](Open_Source/README.md) |
 | [Fig. 10](assets/fig10.png) | Challenges and future trends | Section 7 of the manuscript |
 
 <p align="center">
@@ -143,7 +143,7 @@ All eleven manuscript tables are reproduced in [`tables/`](tables/README.md). Ta
 
 ## 🗂️ Study corpus and metric extraction
 
-`studies_metric_coding.csv` contains the per-study extraction used for the metric-frequency analysis in **Fig. 9**. It covers the **192 distinct studies** cataloged in Tables 3–5 (211 table entries, because 17 studies appear in more than one configuration).
+`studies_metric_coding.csv` contains the per-study extraction used for the metric-frequency analysis in **Fig. 9**. It covers the **193 distinct studies** cataloged in Tables 3–5 (211 table entries, because 16 studies appear in more than one configuration and span multiple fusion levels).
 
 | Column | Meaning |
 |---|---|
@@ -176,11 +176,11 @@ import pandas as pd
 
 df = pd.read_csv("studies_metric_coding.csv")
 counts = df.filter(like="uses_").sum().sort_values(ascending=False)
-print(len(df))       # 192 studies
+print(len(df))       # 193 studies
 print(counts)
 ```
 
-Expected counts: MI 88, Q_AB/F 71, SSIM 66, VIF 59, EN 55, SD 51, SF 40, PSNR 39, SCD 27, DSC 25, FMI 19, Acc 15, MSE 9.
+Expected counts: MI 89, Q_AB/F 71, SSIM 66, VIF 59, EN 56, SD 51, SF 41, PSNR 40, SCD 27, DSC 25, FMI 19, Acc 15, MSE 9.
 
 ## 🚀 Quick start
 
