@@ -71,6 +71,7 @@ MEDFusion/
 ├── CITATION.cff                     # Machine-readable citation metadata
 ├── LICENSE                          # MIT
 ├── .github/CONTRIBUTING.md          # Entry template and review rules
+├── reproduce_audit_and_fig9.py    # Stdlib Python script reproducing Track 1, 238-candidate screening, 193 reconciliation & Fig. 9
 ├── studies_metric_coding.csv        # Per-study extraction behind Fig. 9 (193 studies)
 ├── studies_metric_coding.xlsx
 ├── search_audit/                    # Logged PubMed/OpenAlex records, 238-candidate screening audit & 193-study reconciliation
@@ -169,7 +170,9 @@ All eleven manuscript tables are reproduced in [`tables/`](tables/README.md). Ta
 
 Visual assessment, runtime, registration error and other task-specific measures are retained in the raw column but are not among the 13 families.
 
-**Reproducing Fig. 9.**
+**Reproducing Fig. 9 and the retrieval audit.**
+
+Run the standalone standard-library script [`reproduce_audit_and_fig9.py`](reproduce_audit_and_fig9.py) directly from the repository root (`python reproduce_audit_and_fig9.py`), or inspect [`studies_metric_coding.csv`](studies_metric_coding.csv) directly:
 
 ```python
 import pandas as pd

@@ -25,6 +25,8 @@ This directory archives the strictly date-bounded two-database query records, an
 
 ## Quick Check
 
+Run [`../reproduce_audit_and_fig9.py`](../reproduce_audit_and_fig9.py) from the repository root with standard-library Python (`python reproduce_audit_and_fig9.py`) to verify Track 1 deduplication, the 238-candidate screening ledger, the 193-study reconciliation, and all 13 Fig. 9 metric bars. You can also inspect the tables interactively:
+
 ```python
 import json, pandas as pd
 
